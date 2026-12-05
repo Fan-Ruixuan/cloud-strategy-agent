@@ -22,10 +22,41 @@ data/faiss_index.meta.json
 data/bm25_index.bm25
 data/knowledge_state.json
 
-# ── 前端 ──
+# ── Node / React 依赖与构建产物 ──
+node_modules/
 frontend/node_modules/
+dist/
 frontend/dist/
+dist-ssr/
+build/
+out/
+.next/
+.nuxt/
+coverage/
+
+# ── Node / React 缓存 ──
+.vite/
+.cache/
+.turbo/
+.parcel-cache/
+.eslintcache
+*.tsbuildinfo
+.pnpm-store/
+.yarn/
+.wrangler/
 frontend/.wrangler/
+
+# ── Node 日志 ──
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ── 本地环境覆盖 ──
+*.local
+.env.local
+.env.*.local
 
 # ── 工具与归档 ──
 _archive_from_AProjects/
