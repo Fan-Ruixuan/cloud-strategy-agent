@@ -1,0 +1,38 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ── 本地依赖目录（约 1.1GB，用 pip --target 安装，严禁入库）──
+.pylibs/
+.tmp/
+
+# ── 敏感配置：仅保留模板 ──
+.env
+.env.*
+!.env.example
+
+# ── 运行期数据（索引可由知识库重建，不上传历史素材）──
+data/uploads/
+data/images/
+data/faiss_index.index
+data/faiss_index.meta.json
+data/bm25_index.bm25
+data/knowledge_state.json
+
+# ── 前端 ──
+frontend/node_modules/
+frontend/dist/
+frontend/.wrangler/
+
+# ── 工具与归档 ──
+_archive_from_AProjects/
+.workbuddy/
+.vscode/
+# 本地开发备注（含本机路径，非项目文档）
+_README.md
+
+# ── 日志 ──
+*.log

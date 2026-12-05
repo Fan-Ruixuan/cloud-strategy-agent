@@ -1,0 +1,7 @@
+{
+  "$schema": "https://www.modelscope.cn/api/v1/studios/deploy_schema.json",
+  "sdk_type": "docker",
+  "sdk_version": "6.17.3",
+  "resource_configuration": "platform/2v-cpu-16g-mem",
+  "base_image": "(Recommended for CPU and GPU)ubuntu22.04-py312-torch2.1.0-modelscope1.37.0"
+}
